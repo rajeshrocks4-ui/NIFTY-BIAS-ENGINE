@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-11-27 21:33:45 IST",
+  "timestamp": "2026-11-30 12:23:38 IST",
   "nse_live": false,
-  "spot": 25884.5,
+  "spot": 26150.55,
   "futures": {
-    "price": 25899.5,
-    "basis_pct": 0.058
+    "price": 26165.55,
+    "basis_pct": 0.057
   },
   "bias": {
     "score": -15,
     "sentiment": "Moderately Bearish",
     "conviction": 57,
-    "invalidation": 25848,
+    "invalidation": 25691,
     "factors": {
       "pcr_signal": -25,
       "basis_signal": 5,
@@ -21,50 +21,50 @@
     }
   },
   "expected_range": {
-    "low": 25656,
-    "high": 26112,
-    "band_pts": 456
+    "low": 25920,
+    "high": 26382,
+    "band_pts": 462
   },
   "volatility": {
-    "vix": 16.84,
+    "vix": 16.16,
     "vix_change": 0.0,
     "atm_iv": 14.0,
-    "iv_rank": 27,
+    "iv_rank": 24,
     "regime": "Cheap IV (Favor Debit Spreads)"
   },
   "derivatives": {
     "pcr_oi": 0.74,
     "pcr_chg": 0.53,
-    "atm_strike": 25900,
-    "max_pain": 25900,
-    "max_pain_dist": 16,
-    "gex_flip": 25803,
+    "atm_strike": 26150,
+    "max_pain": 26150,
+    "max_pain_dist": -1,
+    "gex_flip": 25668,
     "top_oi_delta": []
   },
   "cpr": {
-    "pivot": 25796.63,
-    "tc": 25807.93,
-    "bc": 25785.33,
-    "width": 22.6,
-    "type": "Narrow CPR (Trending Day Alert)",
-    "pdh": 25951.65,
-    "pdl": 25619.0,
-    "pdc": 25819.25,
-    "cam_h4": 26002.21,
-    "cam_h3": 25910.73,
-    "cam_l3": 25727.77,
-    "cam_l4": 25636.29
+    "pivot": 25694.08,
+    "tc": 25650.63,
+    "bc": 25737.53,
+    "width": 86.9,
+    "type": "Wide CPR (Rangebound Day)",
+    "pdh": 25909.15,
+    "pdl": 25565.9,
+    "pdc": 25607.2,
+    "cam_h4": 25795.99,
+    "cam_h3": 25701.59,
+    "cam_l3": 25512.81,
+    "cam_l4": 25418.41
   },
   "macros": {
-    "dxy": 104.04,
-    "crude": 90.84,
+    "dxy": 104.27,
+    "crude": 88.72,
     "us10y": 4.94,
-    "usdinr": 92.98
+    "usdinr": 92.32
   },
   "strategy": {
     "name": "Iron Condor",
     "type": "Non-Directional (Neutral Bias + Theta Decay)",
-    "legs": "Sell 26100 CE / Buy 26200 CE  +  Sell 25700 PE / Buy 25600 PE",
+    "legs": "Sell 26350 CE / Buy 26450 CE  +  Sell 25950 PE / Buy 25850 PE",
     "entry": "09:30 to 10:00 AM after Initial Balance forms",
     "target": "60-70% of max premium collected",
     "sl": "Any short leg breaches its strike",
