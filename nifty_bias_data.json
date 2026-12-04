@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 03:36:39 IST",
+  "timestamp": "2026-12-04 21:06:58 IST",
   "nse_live": false,
   "spot": 25648.5,
   "futures": {
@@ -56,10 +56,10 @@
     "cam_l4": 25517.62
   },
   "macros": {
-    "dxy": 105.05,
-    "crude": 89.58,
-    "us10y": 5.08,
-    "usdinr": 92.94
+    "dxy": 104.91,
+    "crude": 91.7,
+    "us10y": 5.02,
+    "usdinr": 92.96
   },
   "strategy": {
     "name": "Bear Put Debit Spread",
