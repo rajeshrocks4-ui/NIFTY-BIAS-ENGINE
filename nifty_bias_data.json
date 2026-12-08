@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07 12:10:42 IST",
+  "timestamp": "2026-12-08 02:28:47 IST",
   "nse_live": false,
   "spot": 25921.2,
   "futures": {
@@ -26,10 +26,10 @@
     "band_pts": 458
   },
   "volatility": {
-    "vix": 15.06,
+    "vix": 14.96,
     "vix_change": 0.0,
     "atm_iv": 14.0,
-    "iv_rank": 20,
+    "iv_rank": 19,
     "regime": "Cheap IV (Favor Debit Spreads)"
   },
   "derivatives": {
@@ -56,9 +56,9 @@
     "cam_l4": 25508.88
   },
   "macros": {
-    "dxy": 104.62,
-    "crude": 91.67,
-    "us10y": 5.02,
+    "dxy": 104.72,
+    "crude": 89.57,
+    "us10y": 5.0,
     "usdinr": 92.71
   },
   "strategy": {
