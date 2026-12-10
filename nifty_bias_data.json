@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09 15:33:44 IST",
+  "timestamp": "2026-12-10 03:29:36 IST",
   "nse_live": false,
   "spot": 25963.35,
   "futures": {
@@ -26,7 +26,7 @@
     "band_pts": 458
   },
   "volatility": {
-    "vix": 14.43,
+    "vix": 14.45,
     "vix_change": 0.0,
     "atm_iv": 14.0,
     "iv_rank": 17,
@@ -56,9 +56,9 @@
     "cam_l4": 25787.9
   },
   "macros": {
-    "dxy": 104.61,
-    "crude": 88.89,
-    "us10y": 4.97,
+    "dxy": 104.65,
+    "crude": 87.55,
+    "us10y": 4.94,
     "usdinr": 92.43
   },
   "strategy": {
