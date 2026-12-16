@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-16 13:45:58 IST",
+  "timestamp": "2026-12-16 21:19:57 IST",
   "nse_live": false,
-  "spot": 25666.7,
+  "spot": 25900.6,
   "futures": {
-    "price": 25681.7,
+    "price": 25915.6,
     "basis_pct": 0.058
   },
   "bias": {
     "score": -45,
     "sentiment": "Strongly Bearish",
     "conviction": 72,
-    "invalidation": 25951,
+    "invalidation": 25968,
     "factors": {
       "pcr_signal": -25,
       "basis_signal": 5,
@@ -21,50 +21,50 @@
     }
   },
   "expected_range": {
-    "low": 25441,
-    "high": 25893,
-    "band_pts": 452
+    "low": 25673,
+    "high": 26129,
+    "band_pts": 456
   },
   "volatility": {
-    "vix": 14.58,
+    "vix": 14.25,
     "vix_change": 0.0,
     "atm_iv": 14.0,
-    "iv_rank": 18,
+    "iv_rank": 17,
     "regime": "Cheap IV (Favor Debit Spreads)"
   },
   "derivatives": {
     "pcr_oi": 0.74,
     "pcr_chg": 0.53,
-    "atm_strike": 25650,
-    "max_pain": 25650,
-    "max_pain_dist": -17,
-    "gex_flip": 25916,
+    "atm_strike": 25900,
+    "max_pain": 25900,
+    "max_pain_dist": -1,
+    "gex_flip": 25927,
     "top_oi_delta": []
   },
   "cpr": {
-    "pivot": 25922.02,
-    "tc": 25911.32,
-    "bc": 25932.72,
-    "width": 21.4,
+    "pivot": 25925.33,
+    "tc": 25928.41,
+    "bc": 25922.25,
+    "width": 6.16,
     "type": "Narrow CPR (Trending Day Alert)",
-    "pdh": 26050.2,
-    "pdl": 25815.25,
-    "pdc": 25900.6,
-    "cam_h4": 26029.82,
-    "cam_h3": 25965.21,
-    "cam_l3": 25835.99,
-    "cam_l4": 25771.38
+    "pdh": 26046.4,
+    "pdl": 25798.1,
+    "pdc": 25931.5,
+    "cam_h4": 26068.07,
+    "cam_h3": 25999.78,
+    "cam_l3": 25863.22,
+    "cam_l4": 25794.93
   },
   "macros": {
-    "dxy": 106.29,
-    "crude": 83.83,
-    "us10y": 4.87,
-    "usdinr": 92.08
+    "dxy": 106.59,
+    "crude": 85.02,
+    "us10y": 4.89,
+    "usdinr": 92.09
   },
   "strategy": {
     "name": "Bear Put Debit Spread",
     "type": "Buy Premium (IV is Cheap)",
-    "legs": "Buy 25650 PE / Sell 25450 PE",
+    "legs": "Buy 25900 PE / Sell 25700 PE",
     "entry": "09:20 to 09:45 AM on VWAP pullback",
     "target": "Rs 140-160",
     "sl": "Rs 40-50",
