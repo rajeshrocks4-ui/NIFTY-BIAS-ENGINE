@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-17 08:55:14 IST",
+  "timestamp": "2026-12-17 18:00:26 IST",
   "nse_live": false,
-  "spot": 25647.15,
+  "spot": 25660.25,
   "futures": {
-    "price": 25662.15,
+    "price": 25675.25,
     "basis_pct": 0.058
   },
   "bias": {
@@ -21,12 +21,12 @@
     }
   },
   "expected_range": {
-    "low": 25421,
-    "high": 25873,
+    "low": 25434,
+    "high": 25886,
     "band_pts": 452
   },
   "volatility": {
-    "vix": 14.13,
+    "vix": 14.16,
     "vix_change": 0.0,
     "atm_iv": 14.0,
     "iv_rank": 16,
@@ -37,7 +37,7 @@
     "pcr_chg": 0.53,
     "atm_strike": 25650,
     "max_pain": 25650,
-    "max_pain_dist": 3,
+    "max_pain_dist": -10,
     "gex_flip": 25710,
     "top_oi_delta": []
   },
@@ -56,10 +56,10 @@
     "cam_l4": 25532.83
   },
   "macros": {
-    "dxy": 106.32,
-    "crude": 85.86,
-    "us10y": 4.89,
-    "usdinr": 92.29
+    "dxy": 106.16,
+    "crude": 87.13,
+    "us10y": 4.98,
+    "usdinr": 92.28
   },
   "strategy": {
     "name": "Bear Put Debit Spread",
