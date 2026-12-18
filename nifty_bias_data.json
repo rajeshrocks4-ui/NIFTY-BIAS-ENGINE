@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-18 08:51:34 IST",
+  "timestamp": "2026-12-18 17:49:39 IST",
   "nse_live": false,
-  "spot": 25763.75,
+  "spot": 25728.55,
   "futures": {
-    "price": 25778.75,
+    "price": 25743.55,
     "basis_pct": 0.058
   },
   "bias": {
@@ -21,15 +21,15 @@
     }
   },
   "expected_range": {
-    "low": 25537,
-    "high": 25991,
+    "low": 25502,
+    "high": 25956,
     "band_pts": 454
   },
   "volatility": {
-    "vix": 13.58,
+    "vix": 13.39,
     "vix_change": 0.0,
     "atm_iv": 14.0,
-    "iv_rank": 14,
+    "iv_rank": 13,
     "regime": "Cheap IV (Favor Debit Spreads)"
   },
   "derivatives": {
@@ -37,7 +37,7 @@
     "pcr_chg": 0.53,
     "atm_strike": 25750,
     "max_pain": 25750,
-    "max_pain_dist": -14,
+    "max_pain_dist": 21,
     "gex_flip": 25617,
     "top_oi_delta": []
   },
@@ -56,10 +56,10 @@
     "cam_l4": 25537.19
   },
   "macros": {
-    "dxy": 106.09,
-    "crude": 87.05,
-    "us10y": 4.97,
-    "usdinr": 92.47
+    "dxy": 106.32,
+    "crude": 88.12,
+    "us10y": 4.99,
+    "usdinr": 92.29
   },
   "strategy": {
     "name": "Iron Condor",
