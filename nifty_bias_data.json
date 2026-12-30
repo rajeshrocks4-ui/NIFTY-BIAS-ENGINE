@@ -1,78 +1,78 @@
 {
-  "timestamp": "2026-12-29 20:20:32 IST",
+  "timestamp": "2026-12-30 09:55:41 IST",
   "nse_live": false,
-  "spot": 25390.65,
+  "spot": 25122.6,
   "futures": {
-    "price": 25405.65,
-    "basis_pct": 0.059
+    "price": 25137.6,
+    "basis_pct": 0.06
   },
   "bias": {
-    "score": -15,
-    "sentiment": "Moderately Bearish",
-    "conviction": 57,
-    "invalidation": 25352,
+    "score": -44,
+    "sentiment": "Strongly Bearish",
+    "conviction": 72,
+    "invalidation": 25318,
     "factors": {
       "pcr_signal": -25,
-      "basis_signal": 5,
+      "basis_signal": 6,
       "vix_signal": 0,
-      "cpr_signal": 15,
+      "cpr_signal": -15,
       "maxpain_signal": 0,
       "macro_signal": -10
     }
   },
   "expected_range": {
-    "low": 25167,
-    "high": 25615,
-    "band_pts": 448
+    "low": 24901,
+    "high": 25345,
+    "band_pts": 444
   },
   "volatility": {
-    "vix": 12.95,
+    "vix": 13.37,
     "vix_change": 0.0,
     "atm_iv": 14.0,
-    "iv_rank": 11,
+    "iv_rank": 13,
     "regime": "Cheap IV (Favor Debit Spreads)"
   },
   "derivatives": {
     "pcr_oi": 0.74,
     "pcr_chg": 0.53,
-    "atm_strike": 25400,
-    "max_pain": 25400,
-    "max_pain_dist": 9,
-    "gex_flip": 25324,
+    "atm_strike": 25100,
+    "max_pain": 25100,
+    "max_pain_dist": -23,
+    "gex_flip": 25280,
     "top_oi_delta": []
   },
   "cpr": {
-    "pivot": 25343.22,
-    "tc": 25311.82,
-    "bc": 25374.62,
-    "width": 62.8,
-    "type": "Wide CPR (Rangebound Day)",
-    "pdh": 25496.25,
-    "pdl": 25253.0,
-    "pdc": 25280.4,
-    "cam_h4": 25414.19,
-    "cam_h3": 25347.29,
-    "cam_l3": 25213.51,
-    "cam_l4": 25146.61
+    "pivot": 25281.87,
+    "tc": 25278.36,
+    "bc": 25285.38,
+    "width": 7.02,
+    "type": "Narrow CPR (Trending Day Alert)",
+    "pdh": 25428.95,
+    "pdl": 25141.8,
+    "pdc": 25274.85,
+    "cam_h4": 25432.78,
+    "cam_h3": 25353.82,
+    "cam_l3": 25195.88,
+    "cam_l4": 25116.92
   },
   "macros": {
-    "dxy": 106.81,
-    "crude": 87.01,
+    "dxy": 106.9,
+    "crude": 85.5,
     "us10y": 5.06,
-    "usdinr": 93.57
+    "usdinr": 93.7
   },
   "strategy": {
-    "name": "Iron Condor",
-    "type": "Non-Directional (Neutral Bias + Theta Decay)",
-    "legs": "Sell 25600 CE / Buy 25700 CE  +  Sell 25200 PE / Buy 25100 PE",
-    "entry": "09:30 to 10:00 AM after Initial Balance forms",
-    "target": "60-70% of max premium collected",
-    "sl": "Any short leg breaches its strike",
-    "rr": "1:1.5",
+    "name": "Bear Put Debit Spread",
+    "type": "Buy Premium (IV is Cheap)",
+    "legs": "Buy 25100 PE / Sell 24900 PE",
+    "entry": "09:20 to 09:45 AM on VWAP pullback",
+    "target": "Rs 140-160",
+    "sl": "Rs 40-50",
+    "rr": "1:2.5 to 1:3.0",
     "greeks": {
-      "delta": 0.02,
-      "theta": 18.0,
-      "vega": -6.2
+      "delta": -0.32,
+      "theta": 8.5,
+      "vega": -2.1
     }
   }
 }
