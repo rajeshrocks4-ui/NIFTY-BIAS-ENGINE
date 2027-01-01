@@ -1,16 +1,16 @@
 {
-  "timestamp": "2027-01-01 10:18:03 IST",
+  "timestamp": "2027-01-01 20:19:26 IST",
   "nse_live": false,
-  "spot": 25275.5,
+  "spot": 25309.9,
   "futures": {
-    "price": 25290.5,
+    "price": 25324.9,
     "basis_pct": 0.059
   },
   "bias": {
     "score": -15,
     "sentiment": "Moderately Bearish",
     "conviction": 57,
-    "invalidation": 25306,
+    "invalidation": 25180,
     "factors": {
       "pcr_signal": -25,
       "basis_signal": 5,
@@ -21,12 +21,12 @@
     }
   },
   "expected_range": {
-    "low": 25052,
-    "high": 25498,
+    "low": 25087,
+    "high": 25533,
     "band_pts": 446
   },
   "volatility": {
-    "vix": 13.36,
+    "vix": 13.37,
     "vix_change": 0.0,
     "atm_iv": 14.0,
     "iv_rank": 13,
@@ -37,23 +37,23 @@
     "pcr_chg": 0.53,
     "atm_strike": 25300,
     "max_pain": 25300,
-    "max_pain_dist": 24,
-    "gex_flip": 25248,
+    "max_pain_dist": -10,
+    "gex_flip": 25164,
     "top_oi_delta": []
   },
   "cpr": {
-    "pivot": 25221.63,
-    "tc": 25265.76,
-    "bc": 25177.5,
-    "width": 88.26,
+    "pivot": 25200.73,
+    "tc": 25139.68,
+    "bc": 25261.78,
+    "width": 122.1,
     "type": "Wide CPR (Rangebound Day)",
-    "pdh": 25309.9,
-    "pdl": 25045.1,
-    "pdc": 25309.9,
-    "cam_h4": 25455.54,
-    "cam_h3": 25382.72,
-    "cam_l3": 25237.08,
-    "cam_l4": 25164.26
+    "pdh": 25496.3,
+    "pdl": 25027.25,
+    "pdc": 25078.65,
+    "cam_h4": 25336.63,
+    "cam_h3": 25207.64,
+    "cam_l3": 24949.66,
+    "cam_l4": 24820.67
   },
   "macros": {
     "dxy": 107.44,
